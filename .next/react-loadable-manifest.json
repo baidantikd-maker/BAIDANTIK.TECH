@@ -1,0 +1,15 @@
+{
+  "app\\page.tsx -> @/components/Plasma": {
+    "id": "app\\page.tsx -> @/components/Plasma",
+    "files": [
+      "static/css/_app-pages-browser_components_Plasma_tsx.css",
+      "static/chunks/_app-pages-browser_components_Plasma_tsx.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/ScrollyCanvas": {
+    "id": "app\\page.tsx -> @/components/ScrollyCanvas",
+    "files": [
+      "static/chunks/_app-pages-browser_components_ScrollyCanvas_tsx.js"
+    ]
+  }
+}
